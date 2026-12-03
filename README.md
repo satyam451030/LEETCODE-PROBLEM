@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0977-squares-of-a-sorted-array) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1480-running-sum-of-1d-array](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/1480-running-sum-of-1d-array) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1572-matrix-diagonal-sum](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/1572-matrix-diagonal-sum) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0977-squares-of-a-sorted-array) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Heap (Priority Queue)
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0881-boats-to-save-people) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 ## Math
 |  |
