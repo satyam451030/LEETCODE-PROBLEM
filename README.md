@@ -241,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0204-count-primes) |
+| [0231-power-of-two](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0268-missing-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Binary Search
@@ -262,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0078-subsets) |
+| [0231-power-of-two](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0268-missing-number) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Backtracking
@@ -284,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0234-palindrome-linked-list) |
 ## Tree
 |  |
