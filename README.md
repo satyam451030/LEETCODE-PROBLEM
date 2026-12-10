@@ -301,12 +301,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0102-binary-tree-level-order-traversal) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0112-path-sum) |
+| [0144-binary-tree-preorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0144-binary-tree-preorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0111-minimum-depth-of-binary-tree](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0112-path-sum) |
 | [0133-clone-graph](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0133-clone-graph) |
+| [0144-binary-tree-preorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0144-binary-tree-preorder-traversal) |
 | [0200-number-of-islands](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0200-number-of-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
@@ -324,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0102-binary-tree-level-order-traversal) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0112-path-sum) |
+| [0144-binary-tree-preorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0144-binary-tree-preorder-traversal) |
 ## Enumeration
 |  |
 | ------- |
@@ -345,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0020-valid-parentheses) |
+| [0144-binary-tree-preorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0144-binary-tree-preorder-traversal) |
 | [0155-min-stack](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0234-palindrome-linked-list) |
 ## Merge Sort
