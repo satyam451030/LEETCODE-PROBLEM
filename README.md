@@ -304,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0144-binary-tree-preorder-traversal) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0590-n-ary-tree-postorder-traversal) |
 ## Depth-First Search
 |  |
@@ -315,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0133-clone-graph) |
 | [0144-binary-tree-preorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0144-binary-tree-preorder-traversal) |
 | [0200-number-of-islands](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0200-number-of-islands) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [1971-find-if-path-exists-in-graph](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
@@ -361,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0144-binary-tree-preorder-traversal) |
 | [0155-min-stack](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0234-palindrome-linked-list) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0590-n-ary-tree-postorder-traversal) |
 ## Merge Sort
 |  |
