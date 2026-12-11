@@ -306,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0144-binary-tree-preorder-traversal) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0590-n-ary-tree-postorder-traversal) |
+| [0617-merge-two-binary-trees](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0617-merge-two-binary-trees) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -318,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0200-number-of-islands) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0590-n-ary-tree-postorder-traversal) |
+| [0617-merge-two-binary-trees](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0617-merge-two-binary-trees) |
 | [1971-find-if-path-exists-in-graph](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
@@ -328,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0112-path-sum) |
 | [0133-clone-graph](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0133-clone-graph) |
 | [0200-number-of-islands](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0200-number-of-islands) |
+| [0617-merge-two-binary-trees](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0617-merge-two-binary-trees) |
 | [1971-find-if-path-exists-in-graph](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
@@ -338,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0144-binary-tree-preorder-traversal) |
+| [0617-merge-two-binary-trees](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0617-merge-two-binary-trees) |
 ## Enumeration
 |  |
 | ------- |
