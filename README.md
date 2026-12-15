@@ -310,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0589-n-ary-tree-preorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0617-merge-two-binary-trees](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0617-merge-two-binary-trees) |
+| [0671-second-minimum-node-in-a-binary-tree](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -323,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0589-n-ary-tree-preorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0617-merge-two-binary-trees](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0617-merge-two-binary-trees) |
+| [0671-second-minimum-node-in-a-binary-tree](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
@@ -345,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0144-binary-tree-preorder-traversal) |
 | [0617-merge-two-binary-trees](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0617-merge-two-binary-trees) |
+| [0671-second-minimum-node-in-a-binary-tree](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 ## Enumeration
 |  |
 | ------- |
