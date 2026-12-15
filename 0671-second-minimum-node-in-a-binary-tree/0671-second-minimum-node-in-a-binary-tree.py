@@ -6,8 +6,6 @@
 #         self.right = right
 class Solution:
     def findSecondMinimumValue(self, root: TreeNode | None) -> int:
-        vals = set()
-
         def inorder(root: TreeNode | Node) -> list[int]:
             if root is None:
                 return []
