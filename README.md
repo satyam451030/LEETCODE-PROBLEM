@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0704-binary-search) |
 | [0860-lemonade-change](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0881-boats-to-save-people) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0912-sort-an-array](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0977-squares-of-a-sorted-array) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/1005-maximize-sum-of-array-after-k-negations) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0560-subarray-sum-equals-k) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Divide and Conquer
 |  |
@@ -137,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0240-search-a-2d-matrix-ii) |
 | [0347-top-k-frequent-elements](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0347-top-k-frequent-elements) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0912-sort-an-array](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0912-sort-an-array) |
 ## Sorting
 |  |
@@ -319,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0590-n-ary-tree-postorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0617-merge-two-binary-trees](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0617-merge-two-binary-trees) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0671-second-minimum-node-in-a-binary-tree) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -358,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0144-binary-tree-preorder-traversal) |
 | [0617-merge-two-binary-trees](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0617-merge-two-binary-trees) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0671-second-minimum-node-in-a-binary-tree) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 ## Enumeration
 |  |
 | ------- |
