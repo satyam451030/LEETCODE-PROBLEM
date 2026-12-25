@@ -266,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0509-fibonacci-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Binary Search
@@ -484,4 +485,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0509-fibonacci-number) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
