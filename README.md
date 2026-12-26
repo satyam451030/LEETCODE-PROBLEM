@@ -236,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0242-valid-anagram) |
 | [1021-remove-outermost-parentheses](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/1021-remove-outermost-parentheses) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/1108-defanging-an-ip-address) |
 | [3498-reverse-degree-of-a-string](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/3498-reverse-degree-of-a-string) |
 ## String Matching
@@ -406,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0589-n-ary-tree-preorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [1021-remove-outermost-parentheses](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/1021-remove-outermost-parentheses) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Merge Sort
 |  |
 | ------- |
