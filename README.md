@@ -403,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0144-binary-tree-preorder-traversal) |
 | [0155-min-stack](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0234-palindrome-linked-list) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0590-n-ary-tree-postorder-traversal) |
@@ -483,6 +484,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0232-implement-queue-using-stacks) |
 | [0304-range-sum-query-2d-immutable](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0304-range-sum-query-2d-immutable) |
 ## Trie
 |  |
@@ -496,4 +498,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0319-bulb-switcher) |
+## Queue
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/satyam451030/LEETCODE-PROBLEM/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
